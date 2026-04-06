@@ -24,13 +24,7 @@ role-based access control, and company-wide analytics.
 2. Run `npm install`
 3. Create `.env` file:
 
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_jwt_secret
-PORT=3000
-EMAIL_USER=your_gmail
-CLIENT_ID=your_oauth_client_id
-CLIENT_SECRET=your_oauth_client_secret
-REFRESH_TOKEN=your_oauth_refresh_token
+<pre> ```env MONGO_URI=your_mongodb_connection_string JWT_SECRET=your_jwt_secret PORT=3000 EMAIL_USER=your_gmail CLIENT_ID=your_oauth_client_id CLIENT_SECRET=your_oauth_client_secret REFRESH_TOKEN=your_oauth_refresh_token ``` </pre>
 
 4. Run `node server.js`
 
